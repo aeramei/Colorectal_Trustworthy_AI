@@ -2,27 +2,27 @@
 
 ## Overview
 
-This research project investigates the development and evaluation of a trustworthy and explainable deep learning framework for colorectal cancer histopathology image analysis.
+This project investigates the development and evaluation of a trustworthy and explainable deep learning framework for colorectal cancer histopathology image analysis.
 
-The study focuses on nine colorectal tissue categories and examines not only classification performance but also model reliability, predictive uncertainty, explainability, calibration, and robustness under image perturbations.
+Rather than focusing solely on classification accuracy, the research examines model reliability through predictive uncertainty estimation, explainability, calibration, robustness, and selective prediction.
 
-A Streamlit-based prototype was also developed to demonstrate the integration of deterministic classification, Monte Carlo Dropout uncertainty estimation, Grad-CAM visualisation, and a provisional human-review recommendation mechanism.
+The project also includes an interactive Streamlit prototype integrating deterministic classification, Monte Carlo Dropout uncertainty estimation, Grad-CAM visualisation, and provisional human-review recommendations.
 
-**Research scope:** Tissue-category classification and model reliability evaluation. The prototype is intended for research and educational purposes, not clinical diagnosis or medical decision-making.
+**Research scope:** Colorectal tissue-category classification and model reliability evaluation. This is an academic research project, not a clinical diagnostic system.
 
 ## Research Objectives
 
-- Develop and evaluate CNN-based models for colorectal histopathology tissue classification.
-- Investigate transfer learning using ResNet50.
-- Evaluate predictive uncertainty using Monte Carlo Dropout.
-- Examine model explainability using Grad-CAM.
-- Assess calibration and robustness under controlled image perturbations.
+- Develop and evaluate deep learning models for colorectal histopathology tissue classification.
+- Investigate ResNet50 transfer learning and compare it with a CNN baseline.
+- Estimate predictive uncertainty using Monte Carlo Dropout.
+- Examine model explanations using Grad-CAM.
+- Evaluate calibration and robustness under controlled image perturbations.
 - Investigate uncertainty-based selective prediction and human-review recommendations.
-- Develop a working prototype integrating the evaluated methods.
+- Develop an interactive prototype demonstrating the integrated framework.
 
 ## Datasets
 
-Two publicly available datasets were used:
+Two publicly available colorectal histopathology datasets were used.
 
 | Dataset | Purpose | Images |
 |---|---|---:|
@@ -33,35 +33,35 @@ The classification task covers nine tissue categories:
 
 `ADI`, `BACK`, `DEB`, `LYM`, `MUC`, `MUS`, `NORM`, `STR`, and `TUM`.
 
-The independent CRC-VAL-HE-7K dataset was reserved for final evaluation rather than model training or model selection.
+The CRC-VAL-HE-7K dataset was reserved for independent final evaluation and was not used for model training or model selection.
 
-Dataset files are not included in this repository. Users should obtain the datasets from their respective official sources and comply with their access and usage conditions.
+Dataset files are not included in this repository. Users should obtain the datasets from their respective official sources and follow the applicable access and usage conditions.
 
 ## Methodology
 
 ### 1. Model Development
 
 - CNN baseline model.
-- ResNet50 transfer learning with a frozen feature extractor and a trainable classification layer.
+- ResNet50 transfer learning using a frozen feature extractor and a trainable classification layer.
 
-### 2. Uncertainty Estimation
+### 2. Predictive Uncertainty Estimation
 
 Monte Carlo Dropout was used to estimate predictive uncertainty through repeated stochastic forward passes.
 
-The evaluated uncertainty measures include:
+Evaluated uncertainty measures include:
 
 - Predictive entropy
 - Expected entropy
 - Mutual information
 - Mean prediction variance
 
-### 3. Explainable AI
+### 3. Explainable Artificial Intelligence
 
 Grad-CAM was applied to visualise image regions contributing to model predictions.
 
-The evaluation included activation characteristics, stability under brightness changes, and faithfulness comparisons against random-region baselines.
+The evaluation examined activation characteristics, explanation stability under brightness changes, and faithfulness comparisons against random-region baselines.
 
-### 4. Reliability and Robustness
+### 4. Model Reliability and Robustness
 
 The framework was evaluated using:
 
@@ -72,19 +72,15 @@ The framework was evaluated using:
 - Error detection performance
 - Brightness, contrast, colour, and blur perturbations
 
-### 5. Prototype Development
+### 5. Selective Prediction
 
-A Streamlit application integrates:
+A validation-derived uncertainty threshold was investigated to identify predictions that may require human review.
 
-- Deterministic ResNet50 predictions
-- Class probability visualisation
-- Monte Carlo Dropout uncertainty estimates
-- Grad-CAM heatmaps
-- Provisional human-review recommendations
+The review mechanism is provisional and intended for research demonstration only.
 
 ## Key Experimental Results
 
-### Independent Evaluation
+### Independent Evaluation: ResNet50
 
 The ResNet50 model achieved the following results on CRC-VAL-HE-7K:
 
@@ -94,9 +90,9 @@ The ResNet50 model achieved the following results on CRC-VAL-HE-7K:
 | Macro F1-score | 87.88% |
 | Weighted F1-score | 89.88% |
 
-Performance varied across tissue categories. In particular, the STR category showed substantially lower classification performance, highlighting the importance of class-wise reliability analysis.
+Performance varied across tissue categories. The STR category showed substantially lower classification performance, demonstrating the importance of class-wise reliability evaluation.
 
-### Uncertainty and Selective Prediction
+### Uncertainty-Based Selective Prediction
 
 Using a validation-derived confidence threshold of 0.595599, the independent evaluation produced:
 
@@ -106,36 +102,74 @@ Using a validation-derived confidence threshold of 0.595599, the independent eva
 | Selective accuracy | 94.15% |
 | Human-review rate | 12.41% |
 
-These results demonstrate the potential of uncertainty-based selective prediction while also revealing limitations in error detection, particularly for difficult tissue categories.
+These results illustrate the potential of uncertainty-based selective prediction. However, error detection performance varied across tissue categories.
 
-### Robustness
+### Robustness Evaluation
 
-Controlled perturbation experiments revealed performance degradation under substantial image blur and certain brightness changes.
+Controlled image perturbation experiments revealed performance degradation under substantial blur and certain brightness changes.
 
-Monte Carlo Dropout uncertainty generally increased under stronger blur conditions, although increased uncertainty did not guarantee correct identification of every incorrect prediction.
+Monte Carlo Dropout uncertainty generally increased under stronger blur conditions. However, increased uncertainty did not guarantee the detection of every incorrect prediction.
 
-### Explainability
+### Grad-CAM Evaluation
 
-Grad-CAM provided visual explanations of model predictions. However, faithfulness comparisons showed that its performance was not consistently superior to random-region baselines across all evaluated conditions.
+Grad-CAM provided visual explanations of model predictions. Quantitative faithfulness comparisons showed that Grad-CAM was not consistently superior to random-region baselines across all evaluated conditions.
 
-These findings emphasise the importance of evaluating explanations quantitatively rather than relying solely on visual inspection.
+This highlights the importance of evaluating explanation quality quantitatively rather than relying solely on visual inspection.
 
-## Technology Stack
+## Interactive Streamlit Prototype
 
-- Python
-- PyTorch
-- Torchvision
-- NumPy
-- Pandas
-- Scikit-learn
-- Matplotlib
-- OpenCV
-- Pillow
-- Streamlit
-- Jupyter Notebook
-- Git and GitHub
+The project includes a Streamlit application integrating:
 
-## Project Structure
+- Deterministic ResNet50 classification
+- Class probability visualisation
+- Monte Carlo Dropout uncertainty estimation
+- Grad-CAM heatmap visualisation
+- Provisional human-review recommendations
+- Support for PNG, JPG, and TIFF image uploads
+
+The prototype runs locally. A public live demo is not currently provided.
+
+### Run the Application Locally
+
+From the project root:
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app/main.py
+```
+
+Open the local address displayed in the terminal, usually:
+
+`http://localhost:8501`
+
+The trained model checkpoint files are not included in this repository. The following files are required under `models/checkpoints/`:
+
+- `resnet50_epoch5.pth`
+- `resnet50_mc_dropout_epoch1.pth`
+
+## Research Notebooks
+
+The Jupyter notebooks document the dataset inspection, preprocessing, baseline experiments, and model development.
+
+| Notebook | Description |
+|---|---|
+| `dataset_check.ipynb` | Dataset inspection and verification |
+| `preprocessing.ipynb` | Image preprocessing |
+| `cnn_baseline.ipynb` | CNN baseline experiments |
+| `resnet50_transfer_learning.ipynb` | ResNet50 transfer learning experiments |
+
+**Viewing the ResNet50 Transfer Learning Notebook**
+
+The ResNet50 transfer learning notebook is approximately 13 MB and includes saved execution outputs. GitHub's built-in notebook preview may take a long time to load.
+
+For a rendered version with code and saved outputs, use:
+
+[View ResNet50 Transfer Learning Notebook with Jupyter nbviewer](https://nbviewer.org/github/aeramei/Colorectal_Trustworthy_AI/blob/master/notebooks/resnet50_transfer_learning.ipynb)
+
+The original notebook is also available in the repository:
+
+[Open notebook on GitHub](https://github.com/aeramei/Colorectal_Trustworthy_AI/blob/master/notebooks/resnet50_transfer_learning.ipynb)
+
+## Repository Structure
 
 ```text
 colorectal-trustworthy-ai/
@@ -161,85 +195,39 @@ colorectal-trustworthy-ai/
 │   ├── validation/
 │   └── prototype_audit_tests/
 │
-├── src/
-├── models/
 ├── .gitignore
 └── README.md
 ```
 
-## Running the Prototype
+## Technology Stack
 
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/aeramei/colorectal-trustworthy-ai.git
-cd colorectal-trustworthy-ai
-```
-
-### 2. Create a Virtual Environment
-
-```bash
-python -m venv .venv
-```
-
-Activate it on Windows PowerShell:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-### 3. Install Dependencies
-
-Install the required Python packages used by the application, including PyTorch, Torchvision, Streamlit, NumPy, Pandas, Matplotlib, and Pillow.
-
-### 4. Prepare Model Checkpoints
-
-The trained model checkpoint files are not included in this repository.
-
-Place the required checkpoints in:
-
-```text
-models/checkpoints/
-```
-
-The application expects:
-
-```text
-resnet50_epoch5.pth
-resnet50_mc_dropout_epoch1.pth
-```
-
-### 5. Launch the Application
-
-From the project root:
-
-```powershell
-python -m streamlit run app/main.py
-```
-
-Open the local URL displayed in the terminal, usually:
-
-```text
-http://localhost:8501
-```
+- **Programming language:** Python
+- **Deep learning:** PyTorch, Torchvision
+- **Data processing:** NumPy, Pandas
+- **Machine learning evaluation:** Scikit-learn
+- **Image processing:** OpenCV, Pillow
+- **Visualisation:** Matplotlib
+- **Interactive application:** Streamlit
+- **Research environment:** Jupyter Notebook
+- **Version control:** Git and GitHub
 
 ## Limitations
 
-- The models were evaluated on specific datasets and experimental subsets; results may not generalise to other laboratories, scanners, or patient populations.
 - The main dataset split was patch-level rather than patient-independent.
-- Performance varied considerably across tissue categories.
-- Grad-CAM explanations were not consistently more faithful than random-region baselines.
+- Model performance varied considerably across tissue categories.
+- Results may not generalise to other laboratories, scanners, or patient populations.
 - Robustness experiments used controlled image perturbations and do not represent every real-world imaging variation.
+- Grad-CAM explanations were not consistently more faithful than random-region baselines.
 - The human-review recommendation rule is provisional and has not been clinically validated.
 - The prototype is not intended for clinical use.
 
 ## Disclaimer
 
-This project is an academic research prototype. It is not a medical device, does not provide clinical diagnoses, and must not be used as a substitute for professional medical assessment.
+This project is an academic research prototype for educational and research purposes. It is not a medical device, does not provide clinical diagnoses, and must not be used as a substitute for professional medical assessment.
 
 ## Acknowledgements
 
-The research uses the NCT-CRC-HE-100K and CRC-VAL-HE-7K colorectal histopathology image datasets. Credit and references should be given to the original dataset authors and publications.
+This research uses the NCT-CRC-HE-100K and CRC-VAL-HE-7K colorectal histopathology image datasets. Appropriate credit should be given to the original dataset authors and publications.
 
 ## Author
 
