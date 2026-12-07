@@ -172,7 +172,7 @@ colorectal-trustworthy-ai/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/colorectal-trustworthy-ai.git
+git clone https://github.com/aeramei/colorectal-trustworthy-ai.git
 cd colorectal-trustworthy-ai
 ```
 
