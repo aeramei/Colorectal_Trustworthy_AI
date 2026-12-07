@@ -1,0 +1,14 @@
+File_Category,File_Name,Exists,Rows,Columns,Missing_Values,Readable
+Selected Samples,resnet50_gradcam_selected_samples.csv,True,45,3,0,True
+45 Sample Grad-CAM Results,resnet50_gradcam_45_samples_results.csv,True,45,10,0,True
+Grad-CAM Quantitative Metrics,resnet50_gradcam_quantitative_metrics.csv,True,45,9,0,True
+Classwise Quantitative Summary,resnet50_gradcam_classwise_quantitative_summary.csv,True,9,7,0,True
+Correct Incorrect Quantitative Summary,resnet50_gradcam_correct_incorrect_quantitative_summary.csv,True,2,7,0,True
+Correct Incorrect Statistical Tests,resnet50_gradcam_correct_incorrect_statistical_tests.csv,True,5,9,0,True
+Brightness Stability Summary,resnet50_gradcam_brightness_stability_summary.csv,True,2,6,0,True
+Correct Incorrect Stability Comparison,resnet50_gradcam_correct_incorrect_stability_comparison.csv,True,4,7,0,True
+Stability Statistical Tests,resnet50_gradcam_stability_statistical_tests.csv,True,6,9,0,True
+Contiguous Random Faithfulness Summary,resnet50_gradcam_contiguous_random_faithfulness_summary.csv,True,6,9,0,True
+Contiguous Random Statistical Tests,resnet50_gradcam_contiguous_random_statistical_tests.csv,True,6,11,0,True
+Faithfulness Bootstrap CI,resnet50_gradcam_contiguous_random_bootstrap_ci.csv,True,6,8,0,True
+Faithfulness Master Findings,resnet50_gradcam_contiguous_random_faithfulness_master.csv,True,6,15,0,True

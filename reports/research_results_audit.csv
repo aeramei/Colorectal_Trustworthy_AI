@@ -1,0 +1,21 @@
+Category,File,Status,Size_KB
+Model Evaluation,resnet50_transfer_learning.ipynb,FOUND,3707.39
+Model Evaluation,resnet50_overall_robustness_comparison.csv,FOUND,0.97
+Grad-CAM and Explainability,resnet50_mc_gradcam_stability.csv,FOUND,0.14
+Grad-CAM and Explainability,resnet50_robust_faithfulness_180.csv,FOUND,25.83
+Grad-CAM and Explainability,resnet50_classwise_robust_faithfulness.csv,FOUND,0.99
+Grad-CAM and Explainability,resnet50_blur_gradcam_faithfulness_180.csv,FOUND,12.07
+Calibration and Selective Prediction,resnet50_mc_dropout_risk_coverage_3000.csv,FOUND,0.62
+Calibration and Selective Prediction,resnet50_combined_calibration_metrics.csv,FOUND,1.29
+Calibration and Selective Prediction,resnet50_integrated_robustness_calibration.csv,FOUND,1.93
+Calibration and Selective Prediction,resnet50_perturbation_brier_nll_summary.csv,FOUND,1.66
+Robustness Evaluation,resnet50_overall_robustness_comparison.csv,FOUND,0.97
+Robustness Evaluation,resnet50_classwise_robustness_summary.csv,FOUND,7.39
+Robustness Evaluation,resnet50_perturbation_ece_summary.csv,FOUND,1.3
+MC Dropout Evaluation,resnet50_mc_dropout_uncertainty_180.csv,FOUND,13.58
+MC Dropout Evaluation,resnet50_mc_dropout_brightness_summary_180.csv,FOUND,0.77
+MC Dropout Evaluation,resnet50_mc_dropout_contrast_summary_180.csv,FOUND,0.77
+MC Dropout Evaluation,resnet50_mc_dropout_colour_summary_180.csv,FOUND,0.78
+MC Dropout Evaluation,resnet50_mc_dropout_blur_summary_180.csv,FOUND,0.48
+MC Dropout Evaluation,resnet50_mc_dropout_all_perturbations_summary_180.csv,FOUND,2.39
+MC Dropout Evaluation,resnet50_mc_dropout_overall_findings.csv,FOUND,0.33

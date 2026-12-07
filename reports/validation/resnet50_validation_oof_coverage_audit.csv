@@ -1,0 +1,8 @@
+Metric,Result
+Total Validation Samples,3000
+Total OOF Evaluation Entries,3000
+Unique Evaluated Samples,3000
+Samples Evaluated Exactly Once,3000
+Samples Evaluated More Than Once,0
+Samples Never Evaluated,0
+OOF Coverage Verified,True

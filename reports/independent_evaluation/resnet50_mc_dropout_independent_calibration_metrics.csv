@@ -1,0 +1,2 @@
+Model,Dataset,Total_Samples,Accuracy,Mean_Confidence,Top_Label_ECE_15_Bins
+ResNet50 MC Dropout,CRC-VAL-HE-7K,7180,0.9004178272980501,0.8458524202715222,0.054565407026528026

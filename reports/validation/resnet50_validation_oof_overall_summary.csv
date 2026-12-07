@@ -1,0 +1,9 @@
+Metric,Result
+Total Evaluation Samples,3000.0
+Automatically Retained Samples,2748.0
+Human Review Samples,252.0
+Correct Retained Predictions,2693.0
+Baseline Accuracy (%),94.93333333333334
+OOF Coverage (%),91.60000000000001
+OOF Selective Accuracy (%),97.99854439592431
+OOF Selective Risk (%),2.001455604075686

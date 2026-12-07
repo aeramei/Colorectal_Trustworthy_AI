@@ -1,0 +1,52 @@
+Category,Metric,Value,Unit
+Heatmap,Total Samples,45,samples
+Heatmap,Mean Activation,0.23889037245278738,Not Applicable
+Heatmap,Mean Active Area,12.597833404195011,%
+Heatmap,Mean Normalized Entropy,0.9637352852786176,Not Applicable
+Prediction: Correct,Mean_Confidence,0.9231678565343221,Not Applicable
+Prediction: Correct,Mean_Activation,0.22220814592364133,Not Applicable
+Prediction: Correct,Mean_Active_Area_Pct,10.258467970521542,Not Applicable
+Prediction: Correct,Mean_Normalized_Entropy,0.9643273206051358,Not Applicable
+Prediction: Incorrect,Mean_Confidence,0.6418347300754653,Not Applicable
+Prediction: Incorrect,Mean_Activation,0.16862705205641665,Not Applicable
+Prediction: Incorrect,Mean_Active_Area_Pct,7.394360739087302,Not Applicable
+Prediction: Incorrect,Mean_Normalized_Entropy,0.9417951218926301,Not Applicable
+Stability: Brightness 0.95,Mean_Spearman,0.9159110022929923,Not Applicable
+Stability: Brightness 0.95,Mean_Cosine_Similarity,0.9641804157610083,Not Applicable
+Stability: Brightness 0.95,Mean_Top20_IoU,0.6991243515873431,Not Applicable
+Stability: Brightness 0.95,Prediction_Consistency_Pct,95.06172839506173,%
+Stability: Brightness 1.05,Mean_Spearman,0.8988140702946621,Not Applicable
+Stability: Brightness 1.05,Mean_Cosine_Similarity,0.9558910551605079,Not Applicable
+Stability: Brightness 1.05,Mean_Top20_IoU,0.6848565897046465,Not Applicable
+Stability: Brightness 1.05,Prediction_Consistency_Pct,87.65432098765432,%
+Stability,Significant Tests After Holm Correction,4,/6
+"Faithfulness: Correct, 20.0% deletion",Mean Extra Probability Drop,0.17434379955132803,Not Applicable
+"Faithfulness: Correct, 20.0% deletion",Holm Adjusted P-value,0.0025177001953125,Not Applicable
+"Faithfulness: Correct, 20.0% deletion",Bootstrap CI Lower,0.07181928969919683,Not Applicable
+"Faithfulness: Correct, 20.0% deletion",Bootstrap CI Upper,0.2892901504577861,Not Applicable
+"Faithfulness: Correct, 20.0% deletion",Statistically Significant,True,Not Applicable
+"Faithfulness: Correct, 40.0% deletion",Mean Extra Probability Drop,0.19578044645410653,Not Applicable
+"Faithfulness: Correct, 40.0% deletion",Holm Adjusted P-value,0.0279998779296875,Not Applicable
+"Faithfulness: Correct, 40.0% deletion",Bootstrap CI Lower,0.054999127965323476,Not Applicable
+"Faithfulness: Correct, 40.0% deletion",Bootstrap CI Upper,0.3500669483004862,Not Applicable
+"Faithfulness: Correct, 40.0% deletion",Statistically Significant,True,Not Applicable
+"Faithfulness: Correct, 60.0% deletion",Mean Extra Probability Drop,0.10834682391917644,Not Applicable
+"Faithfulness: Correct, 60.0% deletion",Holm Adjusted P-value,0.3629302978515625,Not Applicable
+"Faithfulness: Correct, 60.0% deletion",Bootstrap CI Lower,-0.04632147268484305,Not Applicable
+"Faithfulness: Correct, 60.0% deletion",Bootstrap CI Upper,0.26624136386680114,Not Applicable
+"Faithfulness: Correct, 60.0% deletion",Statistically Significant,False,Not Applicable
+"Faithfulness: Incorrect, 20.0% deletion",Mean Extra Probability Drop,0.14316102533775849,Not Applicable
+"Faithfulness: Incorrect, 20.0% deletion",Holm Adjusted P-value,0.230712890625,Not Applicable
+"Faithfulness: Incorrect, 20.0% deletion",Bootstrap CI Lower,-0.031084429896072855,Not Applicable
+"Faithfulness: Incorrect, 20.0% deletion",Bootstrap CI Upper,0.30083088006940667,Not Applicable
+"Faithfulness: Incorrect, 20.0% deletion",Statistically Significant,False,Not Applicable
+"Faithfulness: Incorrect, 40.0% deletion",Mean Extra Probability Drop,0.15083047613743475,Not Applicable
+"Faithfulness: Incorrect, 40.0% deletion",Holm Adjusted P-value,0.230712890625,Not Applicable
+"Faithfulness: Incorrect, 40.0% deletion",Bootstrap CI Lower,-0.03531154585716423,Not Applicable
+"Faithfulness: Incorrect, 40.0% deletion",Bootstrap CI Upper,0.332504344962799,Not Applicable
+"Faithfulness: Incorrect, 40.0% deletion",Statistically Significant,False,Not Applicable
+"Faithfulness: Incorrect, 60.0% deletion",Mean Extra Probability Drop,-0.0018667564399493138,Not Applicable
+"Faithfulness: Incorrect, 60.0% deletion",Holm Adjusted P-value,0.899932861328125,Not Applicable
+"Faithfulness: Incorrect, 60.0% deletion",Bootstrap CI Lower,-0.07687395884108356,Not Applicable
+"Faithfulness: Incorrect, 60.0% deletion",Bootstrap CI Upper,0.07113696101609661,Not Applicable
+"Faithfulness: Incorrect, 60.0% deletion",Statistically Significant,False,Not Applicable

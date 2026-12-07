@@ -1,0 +1,11 @@
+Experiment,Metric,Value,Unit
+Baseline Validation Accuracy,Accuracy,94.9333,%
+5-Fold OOF Evaluation,Selective Accuracy,97.9985,%
+5-Fold OOF Evaluation,Automatic Coverage,91.6,%
+5-Fold OOF Evaluation,Human Review Rate,8.4,%
+5-Fold OOF Error Detection,Error Detection Recall,63.8158,%
+5-Fold OOF Error Detection,Error Detection Precision,38.4921,%
+OOF Uncertainty Ranking,Best AUROC - Inverse Confidence,0.933042,Score
+OOF Uncertainty Ranking,Best AUPRC - Inverse Confidence,0.431293,Score
+Bootstrap Threshold Stability,Bootstrap Success Rate,100,%
+OOF Sample Coverage Audit,Coverage Verified,True,Boolean

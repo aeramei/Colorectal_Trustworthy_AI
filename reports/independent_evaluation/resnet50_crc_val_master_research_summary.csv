@@ -1,0 +1,12 @@
+Category,Metric,Value,Unit,Dataset,Notes
+Independent MC Dropout,Overall Accuracy,90.04,Percent,CRC-VAL-HE-7K,10-pass MC Dropout evaluation
+Independent Selective Prediction,Automatic Coverage,87.5905,Percent,CRC-VAL-HE-7K,Validation-selected 98% target threshold
+Independent Selective Prediction,Selective Accuracy,94.1485,Percent,CRC-VAL-HE-7K,Accuracy of automatically retained samples
+Independent Selective Prediction,Human Review Rate,12.4095,Percent,CRC-VAL-HE-7K,891 samples sent for review
+Independent Error Detection,Error Detection Recall,48.5315,Percent,CRC-VAL-HE-7K,347 of 715 errors detected
+Validation OOF,Selective Accuracy,97.9985,Percent,Validation OOF,5-fold cross-fitted threshold evaluation
+Validation OOF,Automatic Coverage,91.6,Percent,Validation OOF,2748 of 3000 samples retained
+Validation OOF,Error Detection Recall,63.8158,Percent,Validation OOF,97 of 152 errors sent to review
+Validation OOF,Error Detection AUROC,0.933042,Score,Validation OOF,Inverse confidence as error score
+Bootstrap Stability,Bootstrap Success Rate,100.0,Percent,Validation,500 bootstrap iterations
+Bootstrap Stability,Selected Threshold,0.595599,Confidence,Validation,98% target selective accuracy

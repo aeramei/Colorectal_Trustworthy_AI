@@ -1,0 +1,2 @@
+actual_class,predicted_class,mean_confidence,predictive_entropy,expected_entropy,mutual_information,mean_prediction_variance,num_mc_samples
+ADI,ADI,0.9898468,0.060138635,0.04019489,0.019943744,0.0001565908,30

@@ -1,0 +1,3 @@
+Decision,Total_Samples,Correct_Predictions,Mean_Confidence,Mean_Predictive_Entropy,Mean_Mutual_Information,Mean_Prediction_Variance,Incorrect_Predictions,Accuracy,Error_Rate
+Automatic Prediction,2748,2693,0.9211801615648048,0.28484508,0.04864897,0.0019824358,55,0.9799854439592431,0.020014556040756915
+Human Review,252,155,0.4934203615855603,1.172573,0.20537134,0.01231027,97,0.6150793650793651,0.38492063492063494

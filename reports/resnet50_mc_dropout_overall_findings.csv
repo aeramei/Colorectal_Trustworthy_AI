@@ -1,0 +1,6 @@
+Finding,Condition,Value,Unit
+Original Accuracy,Original,92.22222222222223,%
+Lowest Accuracy,Blur - very_strong_blur,30.0,%
+Highest Predictive Entropy,Blur - very_strong_blur,1.422231,Entropy
+Highest Mutual Information,Blur - very_strong_blur,0.320573,Uncertainty
+Highest Prediction Variance,Blur - very_strong_blur,0.013877,Variance

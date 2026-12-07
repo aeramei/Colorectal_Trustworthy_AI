@@ -1,0 +1,13 @@
+Analysis,Metric,Result
+Threshold Stability,Bootstrap Iterations,500.0
+Threshold Stability,Bootstrap Success Rate (%),100.0
+Threshold Stability,Original Threshold,0.5955990552902222
+Threshold Stability,Bootstrap Mean Threshold,0.5952012909650802
+Threshold Stability,Bootstrap Median Threshold,0.5955990552902222
+Threshold Stability,Threshold Standard Deviation,0.028533733867385117
+Threshold Stability,Threshold 95% Lower Bound,0.5427847504615784
+Threshold Stability,Threshold 95% Upper Bound,0.6413627862930298
+Coverage Stability,Mean Coverage (%),91.61133333333332
+Coverage Stability,Coverage Standard Deviation (%),1.6674615339027168
+Coverage Stability,Coverage 95% Lower Bound (%),88.36666666666667
+Coverage Stability,Coverage 95% Upper Bound (%),94.535

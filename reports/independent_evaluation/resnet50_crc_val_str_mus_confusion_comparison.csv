@@ -1,0 +1,3 @@
+Actual_Class,Total_Samples,Incorrect_Predictions,Class_Error_Rate_Pct,Misclassified_As_Other_Class,Directional_Confusion_Count
+STR,421,271,64.37054631828978,MUS,251
+MUS,592,8,1.3513513513513513,STR,7

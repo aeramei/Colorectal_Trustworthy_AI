@@ -1,0 +1,13 @@
+Metric,Result
+True Positives,97.0
+False Positives,155.0
+True Negatives,2693.0
+False Negatives,55.0
+Precision,0.38492063492063494
+Recall,0.6381578947368421
+F1-score,0.4801980198019802
+Specificity,0.9455758426966292
+Detection Accuracy,0.93
+Confidence-based Error AUROC,0.9330416543465406
+Confidence-based Error AUPRC,0.4312934364870432
+Error Prevalence,0.050666666666666665

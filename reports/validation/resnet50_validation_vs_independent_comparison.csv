@@ -1,0 +1,5 @@
+Metric,Validation_OOF,Independent_CRC_VAL,Difference (Percentage Points)
+Automatic Coverage (%),91.6,87.5905,-4.0094999999999885
+Selective Accuracy (%),97.9985,94.1485,-3.8500000000000085
+Human Review Rate (%),8.4,12.4095,4.009499999999999
+Error Detection Recall (%),63.8158,48.5315,-15.284300000000002

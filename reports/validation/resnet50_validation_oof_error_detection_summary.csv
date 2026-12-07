@@ -1,0 +1,7 @@
+Metric,Result
+Total Samples,3000.0
+Total Prediction Errors,152.0
+Errors Sent to Human Review,97.0
+Errors Remaining in Automatic Predictions,55.0
+Error Detection Rate (%),63.81578947368421
+Human Review Samples (%),8.4

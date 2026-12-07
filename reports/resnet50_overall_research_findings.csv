@@ -1,0 +1,7 @@
+Finding,Test_Type,Condition,Metric,Value,Unit
+Original Performance,Original,Original Image,Accuracy,92.22222222222223,%
+Original Calibration,Original,Original Image,ECE,4.571221901310811,%
+Worst Accuracy,Blur,very_strong_blur,Accuracy,31.11111111111111,%
+Highest ECE,Blur,strong_blur,ECE,27.31165673997667,%
+Highest Brier Score,Blur,very_strong_blur,Brier Score,0.8763565435700631,Score
+Highest NLL,Blur,very_strong_blur,NLL,2.3107583336510116,Score

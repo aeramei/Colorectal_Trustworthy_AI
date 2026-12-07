@@ -1,0 +1,11 @@
+Finding,Result,Interpretation
+Deterministic Top-label ECE,0.016388458142061295,15-bin top-label ECE
+MC Dropout Top-label ECE,0.054565407026528026,15-bin top-label ECE
+Deterministic Accuracy,0.9008356545961003,Independent CRC-VAL-HE-7K
+MC Dropout Accuracy,0.9004178272980501,Independent CRC-VAL-HE-7K
+Deterministic Mean Confidence,0.8988008171671309,Mean maximum class probability
+MC Dropout Mean Confidence,0.8458524202715222,Mean MC predictive confidence
+STR Deterministic Calibration Gap,0.3263064993824228,Positive gap indicates overconfidence
+STR MC Dropout Calibration Gap,0.34251519464257213,Positive gap indicates overconfidence
+Deterministic Brier Score,0.15338867897589517,Multiclass Brier Score
+Deterministic NLL,0.3076975643634796,Negative Log-Likelihood

@@ -1,0 +1,6 @@
+Finding,Observation
+Baseline,"Without human review, independent accuracy was 90.04%."
+95% Validation Target,"Threshold 0.295696 retained 99.75% coverage, but detected only 1.54% of independent errors."
+98% Validation Target,"Threshold 0.595599 retained 87.59% coverage, achieved 94.15% selective accuracy, and detected 48.53% of independent errors."
+Coverage-Reliability Trade-off,Higher confidence threshold increased human review and error detection while reducing automatic coverage.
+Generalisation,Validation target accuracies were not fully maintained on the independent CRC-VAL-HE-7K dataset.

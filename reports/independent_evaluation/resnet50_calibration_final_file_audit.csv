@@ -1,0 +1,12 @@
+File,Exists,Size_KB
+reports\independent_evaluation\resnet50_crc_val_independent_calibration_metrics.csv,True,0.17
+reports\independent_evaluation\resnet50_crc_val_independent_reliability_bins.csv,True,0.89
+reports\independent_evaluation\resnet50_crc_val_independent_probabilities.csv,True,1001.96
+reports\independent_evaluation\resnet50_mc_dropout_independent_reliability_bins.csv,True,0.82
+reports\independent_evaluation\resnet50_mc_dropout_independent_calibration_metrics.csv,True,0.17
+reports\independent_evaluation\resnet50_deterministic_toplabel_reliability_bins.csv,True,0.82
+reports\independent_evaluation\resnet50_classwise_calibration_comparison.csv,True,1.37
+reports\figures\resnet50_classwise_calibration_gap_comparison.png,True,101.97
+reports\figures\resnet50_deterministic_vs_mc_dropout_reliability.png,True,186.08
+reports\independent_evaluation\resnet50_calibration_final_research_summary.csv,True,0.76
+reports\independent_evaluation\resnet50_fair_toplabel_calibration_comparison.csv,True,0.22

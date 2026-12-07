@@ -1,0 +1,6 @@
+Finding,Value,Unit,Interpretation
+STR classification error rate,64.37054631828978,Percent,High STR misclassification rate
+MUS classification error rate,1.3513513513513513,Percent,Low MUS misclassification rate
+STR predicted as MUS,251.0,Samples,Dominant STR error direction
+MUS predicted as STR,7.0,Samples,Reverse confusion is much smaller
+Directional confusion ratio,35.857142857142854,Ratio,STR-to-MUS errors relative to MUS-to-STR errors

@@ -1,0 +1,6 @@
+,Correct,Incorrect
+mc_mean_confidence,0.8906535,0.4650462
+predictive_entropy,0.35249186,1.3209819
+expected_entropy,0.29212478,1.0758759
+mutual_information,0.060367066,0.24510588
+mean_prediction_variance,0.002695793,0.012769132

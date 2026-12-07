@@ -1,0 +1,3 @@
+Metric,Value,Number of Heatmaps,Pairwise Comparisons
+Mean SSIM,0.6602963119270914,10,45
+Mean Pearson Correlation,0.7374365329742432,10,45

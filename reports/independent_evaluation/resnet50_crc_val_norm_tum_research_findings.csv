@@ -1,0 +1,6 @@
+Metric,Value,Unit
+Total NORM samples,741.0,Samples
+Total NORM errors,117.0,Samples
+NORM predicted as TUM,97.0,Samples
+NORM errors predicted as TUM,82.90598290598291,Percent
+All NORM samples predicted as TUM,13.090418353576247,Percent

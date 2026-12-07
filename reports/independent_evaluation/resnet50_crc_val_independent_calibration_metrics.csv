@@ -1,0 +1,2 @@
+Model,Dataset,Total_Samples,ECE_15_Bins,Multiclass_Brier_Score,Negative_Log_Likelihood
+ResNet50,CRC-VAL-HE-7K,7180,0.016388424629122426,0.15338867897589517,0.3076975643634796

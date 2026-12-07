@@ -1,0 +1,7 @@
+Audit_Category,Result,Details
+Output Folders,PASSED,All main output folders exist
+Checkpoint Files,PASSED,12 checkpoint files exist and are non-empty
+Checkpoint Loading,PASSED,3 selected checkpoints loaded successfully
+Independent Evaluation Reports,PASSED,11 required CSV files exist and are readable
+Missing Values,PASSED,No missing values in the 11 audited CSV files
+Audit Report,PASSED,Independent evaluation file audit saved successfully

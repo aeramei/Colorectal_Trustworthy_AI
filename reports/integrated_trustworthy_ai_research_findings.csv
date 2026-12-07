@@ -1,0 +1,12 @@
+Category,Finding,Result,Interpretation
+Robustness,Original Accuracy,92.22%,Baseline performance on 180 validation samples
+Robustness,Very Strong Blur Accuracy,31.11%,Severe blur substantially degraded model performance
+Uncertainty,Original Mutual Information,0.074736,Baseline predictive uncertainty
+Uncertainty,Very Strong Blur Mutual Information,0.320573,Uncertainty increased under severe blur
+Correlation,Strongest Spearman Association,-0.929412,Mutual Information vs MC Dropout Accuracy across 16 perturbation conditions
+Statistical Testing,Holm Significant Metrics,4/4,All four correlations remained significant after Holm correction
+Calibration,Independent Deterministic Top-label ECE,0.016388,15-bin ECE on 7180 independent evaluation images
+Calibration,Independent MC Dropout Top-label ECE,0.054565,15-bin ECE on the same 7180 independent evaluation images
+Explainability,Grad-CAM Faithfulness,2/6 significant comparisons,Limited evidence of faithfulness against contiguous random deletion
+Selective Prediction,Independent Automatic Coverage,87.59%,Coverage using the 98% target threshold selected on validation data
+Selective Prediction,Independent Selective Accuracy,94.15%,Accuracy among automatically retained independent samples

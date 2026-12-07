@@ -1,0 +1,10 @@
+true_label,test_type,condition,Accuracy,Mean_Confidence,Total_Samples
+ADI,Blur,very_strong_blur,0.0,59.771598726511,20
+BACK,Brightness,Factor 0.5,95.0,91.8087849020958,20
+DEB,Blur,very_strong_blur,5.0,44.60002675652504,20
+LYM,Blur,strong_blur,15.0,67.74537995457649,20
+MUC,Blur,strong_blur,5.0,49.508322179317474,20
+MUS,Blur,very_strong_blur,0.0,49.821835681796074,20
+NORM,Brightness,Factor 1.5,35.0,55.21738067269325,20
+STR,Brightness,Factor 1.5,10.0,71.55239641666412,20
+TUM,Blur,strong_blur,0.0,65.57162806391716,20

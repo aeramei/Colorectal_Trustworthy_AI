@@ -1,0 +1,12 @@
+Metric,Value
+Bootstrap Success Rate,1.0
+Original Validation Threshold,0.5955990552902222
+Bootstrap Mean Threshold,0.5952012909650802
+Bootstrap Median Threshold,0.5955990552902222
+Threshold Standard Deviation,0.028533733867385117
+Threshold 2.5th Percentile,0.5427847504615784
+Threshold 97.5th Percentile,0.6413627862930298
+Mean Coverage,0.9161133333333332
+Coverage Standard Deviation,0.016674615339027168
+Coverage 2.5th Percentile,0.8836666666666667
+Coverage 97.5th Percentile,0.9453499999999999
