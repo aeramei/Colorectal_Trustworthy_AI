@@ -10,6 +10,12 @@ The project also includes an interactive Streamlit prototype integrating determi
 
 **Research scope:** Colorectal tissue-category classification and model reliability evaluation. This is an academic research project, not a clinical diagnostic system.
 
+## Live Demo
+
+**[Launch the Colorectal Trustworthy AI Prototype](https://colorectal-trustworthy-ai.streamlit.app/)**
+
+The interactive prototype is publicly deployed using Streamlit Community Cloud.
+
 ## Research Objectives
 
 - Develop and evaluate deep learning models for colorectal histopathology tissue classification.
@@ -118,7 +124,7 @@ This highlights the importance of evaluating explanation quality quantitatively 
 
 ## Interactive Streamlit Prototype
 
-The project includes a Streamlit application integrating:
+The project includes an interactive Streamlit application integrating:
 
 - Deterministic ResNet50 classification
 - Class probability visualisation
@@ -127,24 +133,27 @@ The project includes a Streamlit application integrating:
 - Provisional human-review recommendations
 - Support for PNG, JPG, and TIFF image uploads
 
-The prototype runs locally. A public live demo is not currently provided.
+**Live application:** [https://colorectal-trustworthy-ai.streamlit.app/](https://colorectal-trustworthy-ai.streamlit.app/)
 
 ### Run the Application Locally
 
-From the project root:
+Clone the repository and install the dependencies in a Python virtual environment.
+
+From the project root, run:
 
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run app/main.py
 ```
 
-Open the local address displayed in the terminal, usually:
+Open the local address displayed in the terminal.
 
-`http://localhost:8501`
+### Model Checkpoints
 
-The trained model checkpoint files are not included in this repository. The following files are required under `models/checkpoints/`:
+The trained model checkpoint files are hosted separately on Hugging Face:
 
-- `resnet50_epoch5.pth`
-- `resnet50_mc_dropout_epoch1.pth`
+**[Colorectal Trustworthy AI — Hugging Face Model Repository](https://huggingface.co/aeramei/colorectal-trustworthy-ai)**
+
+The application retrieves the required checkpoints automatically through the Hugging Face Hub when they are not available locally.
 
 ## Research Notebooks
 
@@ -172,7 +181,7 @@ The original notebook is also available in the repository:
 ## Repository Structure
 
 ```text
-colorectal-trustworthy-ai/
+Colorectal_Trustworthy_AI/
 │
 ├── app/
 │   ├── __init__.py
@@ -196,6 +205,7 @@ colorectal-trustworthy-ai/
 │   └── prototype_audit_tests/
 │
 ├── .gitignore
+├── requirements.txt
 └── README.md
 ```
 
@@ -208,7 +218,9 @@ colorectal-trustworthy-ai/
 - **Image processing:** OpenCV, Pillow
 - **Visualisation:** Matplotlib
 - **Interactive application:** Streamlit
+- **Model hosting:** Hugging Face Hub
 - **Research environment:** Jupyter Notebook
+- **Deployment:** Streamlit Community Cloud
 - **Version control:** Git and GitHub
 
 ## Limitations
