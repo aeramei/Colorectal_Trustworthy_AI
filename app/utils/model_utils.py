@@ -9,6 +9,7 @@ import streamlit as st
 
 from PIL import Image
 from torchvision import models, transforms
+from huggingface_hub import hf_hub_download
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -17,12 +18,16 @@ CHECKPOINT_DIR = (
     PROJECT_ROOT / "models" / "checkpoints"
 )
 
+HF_REPO_ID = "aeramei/colorectal-trustworthy-ai"
+
+
 CLASS_NAMES = [
     "ADI", "BACK", "DEB", "LYM", "MUC",
     "MUS", "NORM", "STR", "TUM"
 ]
 
 DEVICE = torch.device("cpu")
+
 
 IMAGE_TRANSFORM = transforms.Compose([
     transforms.ToTensor(),
@@ -31,6 +36,24 @@ IMAGE_TRANSFORM = transforms.Compose([
         std=[0.229, 0.224, 0.225]
     )
 ])
+
+
+@st.cache_data
+def get_checkpoint_path(filename):
+
+    local_path = CHECKPOINT_DIR / filename
+
+    # Use local checkpoint if available.
+    if local_path.is_file():
+        return str(local_path)
+
+    # Download checkpoint from public Hugging Face repository.
+    downloaded_path = hf_hub_download(
+        repo_id=HF_REPO_ID,
+        filename=filename
+    )
+
+    return downloaded_path
 
 
 @st.cache_resource
@@ -43,8 +66,8 @@ def load_resnet50():
         len(CLASS_NAMES)
     )
 
-    checkpoint_path = (
-        CHECKPOINT_DIR / "resnet50_epoch5.pth"
+    checkpoint_path = get_checkpoint_path(
+        "resnet50_epoch5.pth"
     )
 
     checkpoint = torch.load(
@@ -77,8 +100,7 @@ def load_mc_dropout_model():
         )
     )
 
-    checkpoint_path = (
-        CHECKPOINT_DIR /
+    checkpoint_path = get_checkpoint_path(
         "resnet50_mc_dropout_epoch1.pth"
     )
 
